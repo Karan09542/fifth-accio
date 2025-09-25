@@ -6,7 +6,7 @@ function OpeningCeremony(nextEvent) {
   setTimeout(() => {
     console.log("Opening Ceremony done. Starting Race...");
     nextEvent(scores, LongJump); // Call Race100M and pass LongJump as next callback
-  }, 1000);
+  }, 3000);
 }
 function Race100M(scores, nextEvent) {
   console.log("100M Race is on...");
@@ -24,7 +24,7 @@ function Race100M(scores, nextEvent) {
 
     console.log("Race finished. Updated scores:", scores);
     nextEvent(scores, HighJump); // Call LongJump and pass HighJump as next callback
-  }, 1000);
+  }, 2000);
 }
 
 function LongJump(scores, nextEvent) {
